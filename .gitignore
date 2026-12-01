@@ -1,0 +1,4 @@
+hooks.config.json
+*.log
+.env
+*.db

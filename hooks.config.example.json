@@ -1,0 +1,10 @@
+{
+  "router": {
+    "heavy_keywords": ["audit", "strategy", "architecture", "root cause", "schema", "budget", "migration", "refactor", "security"],
+    "min_prompt_length": 600,
+    "strong_model": "opus"
+  },
+  "context_watch": {
+    "warn_tokens": 150000
+  }
+}
